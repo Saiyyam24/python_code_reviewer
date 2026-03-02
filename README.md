@@ -1,4 +1,4 @@
-# python_code_reviewer
+# Python Code Reviewer
 
 ## What is this?
 
