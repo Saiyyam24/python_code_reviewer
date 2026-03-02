@@ -1,0 +1,5 @@
+# Open (or create) hello.txt in 'w' (write) mode
+with open("hello.txt", "w") as file:
+    file.write("Hello World")
+
+print("File 'hello.txt' has been created successfully!")

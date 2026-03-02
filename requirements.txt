@@ -1,0 +1,7 @@
+openai
+langchain
+pydantic
+python-dotenv
+google
+google-genai
+radon

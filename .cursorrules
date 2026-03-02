@@ -1,0 +1,53 @@
+Project: Structured Python Code Review Agent
+
+Purpose:
+This project builds a deterministic + AI-augmented Python code review agent.
+The system first performs static analysis using Python logic,
+then calculates a maintainability score (1–10,000),
+then enhances the output using an LLM.
+
+Architecture Rules:
+1. Static analysis logic must remain deterministic.
+2. Scoring formula must remain transparent and reproducible.
+3. LLM must NOT calculate raw metrics.
+4. LLM must only enhance explanation and refactoring suggestions.
+5. All outputs must remain structured (metrics + score + AI review).
+
+File Responsibilities:
+- analyzer.py → Extracts static metrics only.
+- metrics.py → Converts raw metrics into a 1–10,000 score.
+- reviewer.py → Handles LLM prompting and response formatting.
+- main.py → Orchestrates pipeline.
+
+Modification Guidelines:
+- Do not merge deterministic logic with LLM logic.
+- Any change to scoring formula must update README documentation.
+- Avoid adding unnecessary frameworks (no FastAPI unless explicitly required).
+- Keep the project CLI-based and minimal.
+
+Design Philosophy:
+- Deterministic first, AI second.
+- Measurable improvement over generic LLM.
+- Clear separation of concerns.
+- AI-native extensibility.
+
+When extending:
+- Add new metrics inside analyzer.py.
+- Update weighting logic inside metrics.py.
+- Keep prompts structured and explicit in reviewer.py.
+- Maintain clean, testable functions.
+
+Output Format Requirements:
+Always return:
+1. Raw metrics dictionary
+2. Final maintainability score (1–10,000)
+3. Structured AI review with:
+   - Risk summary
+   - Improvement suggestions
+   - Refactored code
+   - Readability rating
+
+Security Rules:
+- Never hardcode API keys.
+- Always use environment variables.
+- .env must never be committed.
