@@ -23,6 +23,5 @@ def review_code(code: str):
         model="gemini-3-flash-preview", 
         contents=prompt     
     )
-    print(response.text)
     return response.text
 
