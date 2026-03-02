@@ -37,8 +37,7 @@ This makes the review process structured, measurable, and engineering-focused.
 
 ### 1️. Clone the repository
 '''bash'''
-git clone https://github.com/your-username/code-review-agent.git
-cd code-review-agent
+git clone https://github.com/Saiyyam24/python_code_reviewer.git
 
 ### 2. Create python environment
 
