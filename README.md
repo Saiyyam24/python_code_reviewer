@@ -35,28 +35,38 @@ This makes the review process structured, measurable, and engineering-focused.
 
 ## How to install?
 
-### 1️. Clone the repository
-'''bash'''
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/your-username/code-review-agent.git
 cd code-review-agent
+```
 
 ### 2. Create python environment
 
+```bash
 python -m venv .venv
 source .venv/bin/activate   # Mac/Linux
 .venv\Scripts\activate      # Windows
+```
 
-### 3. PIP the requirements.txt file
+### 3. Install dependencies
 
-pip install requirements.txt
+```bash
+pip install -r requirements.txt
+```
 
 ### 4. Create .env file
 
+```bash
 GEMINI_API_KEY=your_api_key_here
+```
 
 ## How to use?
 
-python main.py
+```bash
+python main.py path/to/your/code.py
+```
 
 ## Example Output 
 Code Analysis Feedback:
