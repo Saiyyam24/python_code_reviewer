@@ -1,4 +1,4 @@
-# python_code_reviewer
+# Python Code Reviewer
 
 ## What is this?
 
@@ -35,12 +35,18 @@ This makes the review process structured, measurable, and engineering-focused.
 
 ## How to install?
 
+<<<<<<< HEAD
 ### 1. Clone the repository
 
 ```bash
 git clone https://github.com/your-username/code-review-agent.git
 cd code-review-agent
 ```
+=======
+### 1️. Clone the repository
+'''bash'''
+git clone https://github.com/Saiyyam24/python_code_reviewer.git
+>>>>>>> 6e1e7838dd0d2d7f70e69e1ec0fa7f9a7db185fe
 
 ### 2. Create python environment
 
